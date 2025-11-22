@@ -58,13 +58,13 @@ To run this workflow, configure the following credentials inside n8n:
 
   File                                  Description
   ------------------------------------- ------------------------
-  `AI_email_assistant_sanitized.json`   Sanitized n8n workflow
+  `AI_email_assistant.json`   Sanitized n8n workflow
 
 ##  How to Use
 
 ### 1. Import the Workflow
 
-    Settings → Import from File → Select AI_email_assistant_sanitized.json
+    Settings → Import from File → Select AI_email_assistant.json
 
 ### 2. Configure Credentials
 
